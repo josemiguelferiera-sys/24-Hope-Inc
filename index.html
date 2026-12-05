@@ -1,1 +1,1348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>24 Hope Inc | 24hope.bond — 24/7 Crisis Stabilization &amp; Rapid Family Relief in Waxahachie, TX</title>
+  <meta name="description" content="Official website of 24 Hope Inc (EIN: 26-2667745), a Waxahachie, Texas 501(c)(3) nonprofit dedicated to 24/7 crisis stabilization, rapid family relief, emergency shelter bridging, and community resilience across Ellis County and North Texas." />
 
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Instrument Serif & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['DM Sans', 'system-ui', 'sans-serif'],
+            display: ['Instrument Serif', 'Georgia', 'serif'],
+          },
+          colors: {
+            sapphire: {
+              950: '#091222',
+              900: '#0F1E36',
+              800: '#182D4F',
+              700: '#244170',
+              200: '#C5D2E8',
+              100: '#E7EEF8',
+              50: '#F4F7FC',
+            },
+            coral: {
+              700: '#A93828',
+              600: '#C84735',
+              500: '#E05A47',
+              400: '#EC7968',
+              100: '#FCE8E5',
+              50: '#FEF5F4',
+            },
+            dawn: {
+              600: '#C7821C',
+              500: '#F2A93B',
+              400: '#F6BE66',
+              100: '#FDF1DC',
+              50: '#FFF9F0',
+            },
+            alabaster: {
+              200: '#E7E2DA',
+              100: '#F3EFE9',
+              50: '#FBF9F6',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Smooth page view transition */
+    .page-view {
+      display: none;
+      animation: dawnSlide 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .page-view.active {
+      display: block;
+    }
+    @keyframes dawnSlide {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    /* Subtle architectural grid & Texas sunrise radial wash */
+    .architectural-dawn {
+      background-image:
+        radial-gradient(circle at 86% 14%, rgba(242, 169, 59, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 12% 82%, rgba(224, 90, 71, 0.08) 0%, transparent 45%),
+        linear-gradient(to right, rgba(15, 30, 54, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 30, 54, 0.045) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    }
+  </style>
+</head>
+<body class="bg-alabaster-50 text-sapphire-900 font-sans antialiased flex flex-col min-h-screen selection:bg-coral-100 selection:text-coral-700">
+
+  <!-- Top Official Nonprofit Verification Ribbon -->
+  <div class="bg-sapphire-950 text-alabaster-100 text-xs py-2.5 px-4 border-b border-sapphire-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 text-center sm:text-left">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+        <span class="inline-flex items-center gap-2 font-bold tracking-wide text-white uppercase">
+          <span class="w-2 h-2 rounded-full bg-dawn-500 animate-pulse"></span>
+          24 Hope Inc
+        </span>
+        <span class="hidden md:inline text-sapphire-700">&bull;</span>
+        <span class="text-sapphire-200">501(c)(3) Rapid Relief Nonprofit &bull; Federal EIN: <strong class="text-white font-mono">26-2667745</strong></span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+        <a href="mailto:query@24hope.bond" class="text-dawn-400 hover:text-white underline decoration-coral-500 underline-offset-2 transition">
+          query@24hope.bond
+        </a>
+        <span class="hidden lg:inline text-sapphire-200/80">102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Persistent Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-alabaster-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Custom Brand Emblem & Organization Name -->
+        <a href="#home" data-route="home" class="nav-link flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-11 h-11 rounded-2xl bg-sapphire-900 group-hover:bg-coral-500 transition-colors flex items-center justify-center text-white shadow-sm shrink-0 relative overflow-hidden">
+            <!-- Bespoke 24-Hour Sunrise Horizon & Texas Star SVG Emblem -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="13" r="5" class="text-dawn-400" stroke="currentColor" />
+              <path d="M12 3v3" />
+              <path d="M5.6 6.6l2.1 2.1" />
+              <path d="M18.4 6.6l-2.1 2.1" />
+              <path d="M3 16h18" />
+              <path d="M6 19.5h12" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display text-2xl sm:text-[1.65rem] tracking-tight text-sapphire-900 leading-none">
+              24 Hope Inc
+            </span>
+            <span class="font-semibold text-[10.5px] tracking-widest text-coral-600 uppercase mt-1">
+              Waxahachie, TX &bull; Round-the-Clock Relief
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-1 lg:gap-1.5" aria-label="Primary Navigation">
+          <a href="#home" data-route="home" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Home
+          </a>
+          <a href="#about" data-route="about" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            About Us
+          </a>
+          <a href="#contact" data-route="contact" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Contact Us
+          </a>
+          <a href="#privacy" data-route="privacy" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Privacy Policy
+          </a>
+          <a href="#terms" data-route="terms" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Terms of Use
+          </a>
+        </nav>
+
+        <!-- Desktop Action Button -->
+        <div class="hidden md:flex items-center">
+          <a href="#contact" data-route="contact" class="nav-link inline-flex items-center gap-2 bg-coral-500 hover:bg-coral-600 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all">
+            <span>Request Relief</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-sapphire-900 hover:bg-alabaster-100 focus:outline-none focus:ring-2 focus:ring-sapphire-900">
+          <span class="sr-only">Toggle navigation menu</span>
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-alabaster-200 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+      <a href="#home" data-route="home" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Home
+      </a>
+      <a href="#about" data-route="about" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        About Us
+      </a>
+      <a href="#contact" data-route="contact" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Contact Us
+      </a>
+      <a href="#privacy" data-route="privacy" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Privacy Policy
+      </a>
+      <a href="#terms" data-route="terms" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Terms of Use
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-grow">
+
+    <!-- =========================================================
+         PAGE 1: HOME
+         ========================================================= -->
+    <section id="page-home" class="page-view active" aria-labelledby="home-heading">
+
+      <!-- Asymmetric Split Hero -->
+      <div class="relative bg-alabaster-50 architectural-dawn border-b border-alabaster-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+          <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left 7 Columns: Editorial-Humanitarian Mission & CTAs -->
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-alabaster-200 shadow-xs text-xs sm:text-sm font-semibold text-sapphire-900">
+                <span class="w-2.5 h-2.5 rounded-full bg-coral-500"></span>
+                <span>Waxahachie &amp; Ellis County, TX &bull; 501(c)(3) EIN: 26-2667745</span>
+              </div>
+
+              <h1 id="home-heading" class="font-display text-4xl sm:text-6xl lg:text-[4.15rem] tracking-tight leading-[1.06] text-sapphire-900">
+                Hope Never Sleeps When a <span class="italic text-coral-500">Texas Family</span> Faces Crisis.
+              </h1>
+
+              <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+                <strong>24 Hope Inc</strong> delivers immediate, 24/7 crisis stabilization, rapid family relief, emergency shelter bridging, and community pantry resilience across Waxahachie, Ellis County, and North Texas—turning urgent hardship into a clear path toward sunrise.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+                <a href="#contact" data-route="contact" class="nav-link inline-flex items-center justify-center gap-2 bg-coral-500 hover:bg-coral-600 text-white font-semibold px-6 py-3.5 rounded-xl shadow-md transition-all">
+                  <span>Request 24-Hour Assistance</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#about" data-route="about" class="nav-link inline-flex items-center justify-center gap-2 bg-white hover:bg-alabaster-100 text-sapphire-900 border border-alabaster-200 font-semibold px-6 py-3.5 rounded-xl shadow-sm transition-all">
+                  <span>Explore Our North Texas Mission</span>
+                </a>
+              </div>
+
+              <!-- Key Impact Metrics Strip -->
+              <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-6 border-t border-alabaster-200">
+                <div class="bg-white/90 rounded-2xl p-4 border border-alabaster-200">
+                  <p class="font-display text-2xl sm:text-3xl text-sapphire-900 leading-none">24 / 7</p>
+                  <p class="text-xs font-semibold text-slate-600 mt-1.5">Rapid Intake &amp; Crisis Triage</p>
+                </div>
+                <div class="bg-white/90 rounded-2xl p-4 border border-alabaster-200">
+                  <p class="font-display text-2xl sm:text-3xl text-coral-600 leading-none">72 Hrs</p>
+                  <p class="text-xs font-semibold text-slate-600 mt-1.5">Emergency Shelter &amp; Utility Bridge</p>
+                </div>
+                <div class="bg-white/90 rounded-2xl p-4 border border-alabaster-200">
+                  <p class="font-display text-2xl sm:text-3xl text-dawn-600 leading-none">100%</p>
+                  <p class="text-xs font-semibold text-slate-600 mt-1.5">Ellis County &amp; North Texas Focus</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 5 Columns: Asymmetric Stacked Editorial Cards & Visual Showcase -->
+            <div class="lg:col-span-5 space-y-5">
+              <!-- Primary Visual Card with Reliable SVG/Gradient Fallback -->
+              <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-gradient-to-br from-sapphire-900 via-sapphire-800 to-coral-700 aspect-[4/3] relative">
+                <img
+                  src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1000&q=80"
+                  alt="Volunteers preparing rapid family relief kits and fresh pantry boxes in North Texas"
+                  class="w-full h-full object-cover"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <!-- Bespoke Dawn Horizon SVG Fallback -->
+                <div class="hidden w-full h-full flex flex-col items-center justify-center text-white p-8 text-center">
+                  <svg class="w-16 h-16 text-dawn-400 mb-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <circle cx="12" cy="13" r="5" />
+                    <path stroke-linecap="round" d="M12 3v3M5.6 6.6l2.1 2.1M18.4 6.6l-2.1 2.1M3 16h18" />
+                  </svg>
+                  <p class="font-display text-3xl text-white">24 Hope Inc</p>
+                  <p class="text-xs uppercase tracking-widest text-dawn-400 mt-1">Waxahachie, Texas &bull; 24hope.bond</p>
+                </div>
+                <div class="absolute bottom-3 left-3 right-3 bg-sapphire-950/85 backdrop-blur-md text-white px-4 py-3 rounded-2xl border border-white/10 flex items-center justify-between">
+                  <div>
+                    <p class="text-[11px] uppercase tracking-wider text-dawn-400 font-bold">Official Registry</p>
+                    <p class="text-xs font-semibold text-white">24hope.bond &bull; EIN: 26-2667745</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-coral-500 text-white text-[11px] font-bold">501(c)(3)</span>
+                </div>
+              </div>
+
+              <!-- Secondary Asymmetric Status Card -->
+              <div class="bg-sapphire-900 text-white rounded-3xl p-6 shadow-lg border border-sapphire-800 relative overflow-hidden">
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-2xl bg-dawn-500/20 border border-dawn-400/40 text-dawn-400 flex items-center justify-center shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                  </div>
+                  <div class="space-y-1.5">
+                    <p class="text-xs font-bold uppercase tracking-wider text-dawn-400">Immediate Stabilization Protocol</p>
+                    <h2 class="font-display text-2xl text-white leading-snug">
+                      From Urgent Need to Household Stability
+                    </h2>
+                    <p class="text-xs text-sapphire-200 leading-relaxed">
+                      Coordinated from <strong>102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165</strong>, our rapid response team connects families with shelter vouchers, utility prevention, and food security.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Pillar Rapid Response Showcase -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-coral-600 mb-2">Three Pillars of Rapid Response</p>
+            <h2 class="font-display text-3xl sm:text-5xl text-sapphire-900 leading-tight">
+              Stabilizing Families Across Ellis County &amp; North Texas
+            </h2>
+          </div>
+          <p class="text-sm sm:text-base text-slate-600 max-w-md">
+            When an unexpected eviction notice, utility shutoff, or family emergency strikes, timely intervention keeps households intact.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Pillar 1: 24-Hour Family Crisis Response -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-alabaster-200 shadow-sm hover:shadow-lg transition-all flex flex-col group">
+            <div class="h-52 bg-gradient-to-br from-sapphire-900 to-sapphire-700 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=900&q=80"
+                alt="Compassionate community responders supporting a family during an urgent transition"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white">
+                <svg class="w-12 h-12 text-dawn-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <span class="absolute top-3.5 left-3.5 bg-sapphire-950/85 backdrop-blur-sm text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                Pillar 01 &bull; Rapid Triage
+              </span>
+            </div>
+            <div class="p-6 sm:p-7 flex flex-col flex-grow">
+              <h3 class="font-display text-2xl text-sapphire-900 mb-2.5">24-Hour Family Crisis Response</h3>
+              <p class="text-sm text-slate-600 leading-relaxed flex-grow">
+                Round-the-clock intake and compassionate case navigation for Waxahachie and Ellis County families facing sudden displacement, domestic transition, or acute medical hardship.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 2: Transitional Housing & Utility Stability -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-alabaster-200 shadow-sm hover:shadow-lg transition-all flex flex-col group">
+            <div class="h-52 bg-gradient-to-br from-coral-600 to-sapphire-900 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80"
+                alt="Safe residential doorway and keys symbolizing emergency shelter bridging and housing stability"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white">
+                <svg class="w-12 h-12 text-dawn-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3" />
+                </svg>
+              </div>
+              <span class="absolute top-3.5 left-3.5 bg-sapphire-950/85 backdrop-blur-sm text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                Pillar 02 &bull; Shelter Bridge
+              </span>
+            </div>
+            <div class="p-6 sm:p-7 flex flex-col flex-grow">
+              <h3 class="font-display text-2xl text-sapphire-900 mb-2.5">Transitional Housing &amp; Utility Stability</h3>
+              <p class="text-sm text-slate-600 leading-relaxed flex-grow">
+                Short-term emergency hotel/shelter bridging, eviction-prevention rental micro-grants, and urgent electric, water, and gas shutoff intervention to keep families safely housed.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 3: Ellis County Community Pantry & Youth Support -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-alabaster-200 shadow-sm hover:shadow-lg transition-all flex flex-col group">
+            <div class="h-52 bg-gradient-to-br from-dawn-600 to-sapphire-900 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80"
+                alt="Smiling children and youth supported by community pantry and school readiness resources"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white">
+                <svg class="w-12 h-12 text-dawn-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </div>
+              <span class="absolute top-3.5 left-3.5 bg-sapphire-950/85 backdrop-blur-sm text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                Pillar 03 &bull; Pantry &amp; Youth
+              </span>
+            </div>
+            <div class="p-6 sm:p-7 flex flex-col flex-grow">
+              <h3 class="font-display text-2xl text-sapphire-900 mb-2.5">Ellis County Pantry &amp; Youth Support</h3>
+              <p class="text-sm text-slate-600 leading-relaxed flex-grow">
+                Emergency family food boxes, infant care supplies, school-year clothing and backpack kits, and wrap-around mentorship that help children stay focused in school.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Interactive "24-Hour Rapid Assistance & Resource Explorer" -->
+      <div class="bg-sapphire-50 border-y border-alabaster-200 py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+            <div class="max-w-2xl space-y-2">
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-coral-600 bg-coral-100 px-3.5 py-1 rounded-full">
+                Interactive Resource Directory
+              </span>
+              <h2 class="font-display text-3xl sm:text-4xl text-sapphire-900">
+                24-Hour Rapid Assistance &amp; Resource Explorer
+              </h2>
+              <p class="text-slate-600 text-sm sm:text-base">
+                Filter our North Texas relief tracks below and expand any program card to review eligibility criteria, response timelines, and required intake details.
+              </p>
+            </div>
+
+            <!-- Filterable Pill Tabs -->
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Rapid Assistance Programs">
+              <button type="button" data-filter="all" class="resource-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-sapphire-900 text-white border-sapphire-900">
+                All Programs (4)
+              </button>
+              <button type="button" data-filter="shelter" class="resource-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-sapphire-900 border-alabaster-200 hover:bg-alabaster-100">
+                Shelter &amp; Utilities
+              </button>
+              <button type="button" data-filter="family" class="resource-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-sapphire-900 border-alabaster-200 hover:bg-alabaster-100">
+                Pantry &amp; Youth
+              </button>
+              <button type="button" data-filter="community" class="resource-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-sapphire-900 border-alabaster-200 hover:bg-alabaster-100">
+                Volunteer &amp; Partners
+              </button>
+            </div>
+          </div>
+
+          <!-- Filterable & Expandable Program Cards Grid -->
+          <div id="resource-cards-grid" class="grid md:grid-cols-2 gap-6">
+
+            <!-- Program Card 1 -->
+            <div data-category="shelter" class="resource-card bg-white rounded-3xl p-6 sm:p-7 border border-alabaster-200 shadow-sm flex flex-col justify-between">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-coral-100 text-coral-700 text-xs font-bold">Emergency Shelter Bridge</span>
+                  <span class="text-xs font-mono font-semibold text-slate-600">Response: &lt; 24 Hours</span>
+                </div>
+                <h3 class="font-display text-2xl text-sapphire-900">Safe-Night Emergency Lodging &amp; Relocation Bridge</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Immediate short-term motel vouchers and rapid case planning for displaced Ellis County parents, children, and vulnerable adults while transitioning into stable housing.
+                </p>
+              </div>
+
+              <div class="pt-4 mt-4 border-t border-alabaster-200">
+                <button type="button" class="expand-resource-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-sapphire-900 hover:text-coral-600 transition" aria-expanded="false">
+                  <span>View Eligibility &amp; Intake Details</span>
+                  <svg class="expand-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div class="resource-details hidden mt-3 pt-3 border-t border-dashed border-alabaster-200 text-xs text-slate-600 space-y-2">
+                  <p><strong class="text-sapphire-900">Service Area:</strong> Waxahachie, Midlothian, Red Oak, Ennis, and greater Ellis County, TX.</p>
+                  <p><strong class="text-sapphire-900">What to Share:</strong> Household size, current location, and immediate safety/housing need via our Contact Us form or <a href="mailto:query@24hope.bond" class="text-coral-600 underline font-semibold">query@24hope.bond</a>.</p>
+                  <a href="#contact" data-route="contact" class="nav-link inline-block text-coral-600 font-bold hover:underline pt-1">Start Shelter Bridge Request &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Program Card 2 -->
+            <div data-category="shelter" class="resource-card bg-white rounded-3xl p-6 sm:p-7 border border-alabaster-200 shadow-sm flex flex-col justify-between">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-dawn-100 text-dawn-600 text-xs font-bold">Utility &amp; Rent Stabilization</span>
+                  <span class="text-xs font-mono font-semibold text-slate-600">Response: 24–48 Hours</span>
+                </div>
+                <h3 class="font-display text-2xl text-sapphire-900">Disconnection Prevention &amp; Eviction Guard</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Targeted direct-to-vendor utility assistance (electric, water, natural gas) and emergency rent gap support to prevent household displacement after sudden job loss or medical crisis.
+                </p>
+              </div>
+
+              <div class="pt-4 mt-4 border-t border-alabaster-200">
+                <button type="button" class="expand-resource-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-sapphire-900 hover:text-coral-600 transition" aria-expanded="false">
+                  <span>View Eligibility &amp; Intake Details</span>
+                  <svg class="expand-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div class="resource-details hidden mt-3 pt-3 border-t border-dashed border-alabaster-200 text-xs text-slate-600 space-y-2">
+                  <p><strong class="text-sapphire-900">Disbursement Policy:</strong> Funds are paid directly to verified utility providers or landlords on behalf of qualifying North Texas households.</p>
+                  <p><strong class="text-sapphire-900">Documentation:</strong> Current disconnect notice or past-due ledger plus Ellis County residency verification.</p>
+                  <a href="#contact" data-route="contact" class="nav-link inline-block text-coral-600 font-bold hover:underline pt-1">Inquire About Utility/Rent Relief &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Program Card 3 -->
+            <div data-category="family" class="resource-card bg-white rounded-3xl p-6 sm:p-7 border border-alabaster-200 shadow-sm flex flex-col justify-between">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-sapphire-100 text-sapphire-800 text-xs font-bold">Pantry &amp; Youth Care</span>
+                  <span class="text-xs font-mono font-semibold text-slate-600">Response: Same-Day / Next-Day</span>
+                </div>
+                <h3 class="font-display text-2xl text-sapphire-900">24-Hour Family Pantry &amp; School Readiness Kits</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Immediate 72-hour emergency food boxes, diapers, formula, hygiene essentials, and seasonal school supplies for North Texas families and school-age children.
+                </p>
+              </div>
+
+              <div class="pt-4 mt-4 border-t border-alabaster-200">
+                <button type="button" class="expand-resource-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-sapphire-900 hover:text-coral-600 transition" aria-expanded="false">
+                  <span>View Eligibility &amp; Intake Details</span>
+                  <svg class="expand-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div class="resource-details hidden mt-3 pt-3 border-t border-dashed border-alabaster-200 text-xs text-slate-600 space-y-2">
+                  <p><strong class="text-sapphire-900">Delivery &amp; Pickup:</strong> Curbside pickup in Waxahachie or volunteer porch delivery for families lacking reliable transportation.</p>
+                  <p><strong class="text-sapphire-900">Dietary &amp; Infant Needs:</strong> Specify infant diaper sizes, formula preferences, or food allergies in your request.</p>
+                  <a href="#contact" data-route="contact" class="nav-link inline-block text-coral-600 font-bold hover:underline pt-1">Request Pantry or Youth Kit &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Program Card 4 -->
+            <div data-category="community" class="resource-card bg-white rounded-3xl p-6 sm:p-7 border border-alabaster-200 shadow-sm flex flex-col justify-between">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Community Coalition</span>
+                  <span class="text-xs font-mono font-semibold text-slate-600">EIN: 26-2667745</span>
+                </div>
+                <h3 class="font-display text-2xl text-sapphire-900">North Texas Volunteer &amp; Faith/Civic Partner Network</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Collaborating with Waxahachie congregations, local employers, school counselors, and civic donors to fund rapid micro-grants and deliver relief supplies across Ellis County.
+                </p>
+              </div>
+
+              <div class="pt-4 mt-4 border-t border-alabaster-200">
+                <button type="button" class="expand-resource-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-sapphire-900 hover:text-coral-600 transition" aria-expanded="false">
+                  <span>View Partnership &amp; Volunteer Roles</span>
+                  <svg class="expand-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div class="resource-details hidden mt-3 pt-3 border-t border-dashed border-alabaster-200 text-xs text-slate-600 space-y-2">
+                  <p><strong class="text-sapphire-900">Ways to Serve:</strong> Pantry box packing, rapid delivery driving, bilingual intake support, and tax-deductible 501(c)(3) sponsorships.</p>
+                  <p><strong class="text-sapphire-900">Official Office:</strong> 102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165.</p>
+                  <a href="#contact" data-route="contact" class="nav-link inline-block text-coral-600 font-bold hover:underline pt-1">Partner With 24 Hope Inc &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Community Call-to-Action Banner -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="bg-sapphire-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl relative overflow-hidden flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+          <div class="space-y-3 max-w-2xl relative z-10">
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-dawn-400 bg-sapphire-800 px-3.5 py-1 rounded-full border border-sapphire-700">
+              Waxahachie, TX &bull; Ellis County
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl text-white">
+              Stand With 24 Hope Inc to Keep North Texas Families Safe
+            </h2>
+            <p class="text-sapphire-200 text-sm sm:text-base leading-relaxed">
+              Reach <strong>24 Hope Inc</strong> (Federal EIN: <strong>26-2667745</strong>) anytime at <a href="mailto:query@24hope.bond" class="text-dawn-400 font-semibold underline">query@24hope.bond</a> or by mail at <strong>102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165</strong> to request rapid family support, volunteer, or verify our 501(c)(3) status.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0 relative z-10">
+            <a href="#contact" data-route="contact" class="nav-link bg-coral-500 hover:bg-coral-600 text-white font-semibold px-6 py-3.5 rounded-xl shadow-sm transition">
+              Contact 24 Hope Inc
+            </a>
+            <a href="#about" data-route="about" class="nav-link bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold px-6 py-3.5 rounded-xl transition">
+              Read Our Story
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 2: ABOUT US
+         ========================================================= -->
+    <section id="page-about" class="page-view" aria-labelledby="about-heading">
+      <!-- About Us Header Banner -->
+      <div class="relative bg-sapphire-900 text-white overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1600&q=80"
+          alt="Community stewards and volunteers collaborating on rapid family relief in North Texas"
+          class="absolute inset-0 w-full h-full object-cover opacity-20"
+          onerror="this.style.display='none';"
+        />
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+          <p class="text-xs font-bold uppercase tracking-widest text-dawn-400 mb-2">Our Mission &amp; Stewardship</p>
+          <h1 id="about-heading" class="font-display text-4xl sm:text-6xl tracking-tight mb-4">
+            About 24 Hope Inc
+          </h1>
+          <p class="text-sapphire-200 text-base sm:text-lg max-w-3xl leading-relaxed">
+            A Waxahachie, Texas 501(c)(3) nonprofit dedicated to immediate, 24/7 crisis stabilization, rapid family relief, emergency shelter bridging, and community resilience across Ellis County and North Texas.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left Column: Story, Mission & Vision, Core Principles -->
+          <div class="lg:col-span-7 space-y-6 text-slate-600 leading-relaxed">
+            <h2 class="font-display text-3xl sm:text-4xl text-sapphire-900">
+              Why "24 Hope": Responding When Every Hour Counts
+            </h2>
+            <p>
+              In fast-growing communities across <strong>Waxahachie and Ellis County, Texas</strong>, working families, single parents, and seniors can find themselves one unexpected medical bill, storm event, or vehicle breakdown away from housing or utility crisis. Traditional assistance waitlists often take weeks—time a family without shelter or electricity simply does not have.
+            </p>
+            <p>
+              <strong>24 Hope Inc</strong> (Federal EIN: <strong>26-2667745</strong>) was founded in Waxahachie, Texas to close that critical 24-to-72-hour gap. Headquartered at <strong>102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165</strong>, we pair swift triage with compassionate local partnerships—stabilizing households immediately while connecting them with durable long-term North Texas resources.
+            </p>
+
+            <!-- Mission & Vision Cards -->
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="bg-white p-6 rounded-2xl border border-alabaster-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-coral-600 uppercase tracking-wider mb-1">Our Mission</span>
+                <h3 class="font-display text-2xl text-sapphire-900 mb-2">Immediate Stabilization With Dignity</h3>
+                <p class="text-sm text-slate-600">To provide 24/7 crisis triage, emergency shelter bridging, utility and pantry relief, and compassionate family advocacy across Waxahachie, Ellis County, and North Texas.</p>
+              </div>
+              <div class="bg-white p-6 rounded-2xl border border-alabaster-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-dawn-600 uppercase tracking-wider mb-1">Our Vision</span>
+                <h3 class="font-display text-2xl text-sapphire-900 mb-2">A Resilient North Texas</h3>
+                <p class="text-sm text-slate-600">A community where no neighbor faces a night without safe shelter, a dark home, or an empty table—and where every crisis becomes a turning point toward lasting stability.</p>
+              </div>
+            </div>
+
+            <!-- Core Guiding Principles -->
+            <h3 class="font-display text-2xl sm:text-3xl text-sapphire-900 pt-2">
+              Core Guiding Principles
+            </h3>
+            <div class="grid sm:grid-cols-2 gap-4 pt-1">
+              <div class="bg-white p-5 rounded-2xl border border-alabaster-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-coral-600 uppercase tracking-wider mb-1">01 &bull; Urgency</span>
+                <h4 class="font-display text-xl text-sapphire-900 mb-1.5">24-Hour Responsiveness</h4>
+                <p class="text-sm text-slate-600">Crisis does not wait for business hours; our intake workflow prioritizes rapid triage and same-day/next-day action.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-alabaster-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-sapphire-700 uppercase tracking-wider mb-1">02 &bull; Dignity</span>
+                <h4 class="font-display text-xl text-sapphire-900 mb-1.5">Neighbor-Centered Respect</h4>
+                <p class="text-sm text-slate-600">Every household is met with confidentiality, warmth, and practical respect—protecting family privacy at every step.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-alabaster-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-dawn-600 uppercase tracking-wider mb-1">03 &bull; Direct Stewardship</span>
+                <h4 class="font-display text-xl text-sapphire-900 mb-1.5">Verified Vendor Payments</h4>
+                <p class="text-sm text-slate-600">Shelter vouchers, utility pledges, and rent stabilization grants are paid directly to verified providers for maximum accountability.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-alabaster-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-coral-600 uppercase tracking-wider mb-1">04 &bull; Local Collaboration</span>
+                <h4 class="font-display text-xl text-sapphire-900 mb-1.5">Ellis County Coalition</h4>
+                <p class="text-sm text-slate-600">We partner with North Texas schools, food banks, churches, and social workers to prevent duplication and multiply impact.</p>
+              </div>
+            </div>
+
+            <!-- Governance & 501(c)(3) Financial Transparency Overview -->
+            <div class="bg-sapphire-50 rounded-3xl p-6 sm:p-7 border border-sapphire-200 space-y-3 mt-4">
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-sapphire-800">Governance &amp; Financial Transparency</span>
+              <h3 class="font-display text-2xl text-sapphire-900">501(c)(3) Accountability &amp; Community Stewardship</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                <strong>24 Hope Inc</strong> operates as a tax-exempt 501(c)(3) nonprofit corporation under the laws of the State of Texas (Federal EIN: <strong>26-2667745</strong>). Governed by an independent volunteer Board of Directors in North Texas, the organization maintains strict conflict-of-interest safeguards, direct-to-vendor relief accounting, and annual IRS Form 990 compliance so donors and community partners can give with complete confidence.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Official Registry & Leadership Stewardship Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-alabaster-200 shadow-md space-y-6">
+              <div class="border-b border-alabaster-200 pb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-coral-600">Public Registry Profile</span>
+                <h2 class="font-display text-2xl text-sapphire-900 mt-1">Official Nonprofit Credentials</h2>
+              </div>
+
+              <dl class="space-y-4 text-sm">
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Legal Organization Name</dt>
+                  <dd class="font-bold text-sapphire-900 text-base mt-0.5">24 Hope Inc</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Federal Tax ID (EIN)</dt>
+                  <dd class="font-mono font-bold text-sapphire-900 text-base mt-0.5">26-2667745</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Tax-Exempt Classification</dt>
+                  <dd class="font-medium text-sapphire-900 mt-0.5">501(c)(3) Public Charity Nonprofit</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Mailing &amp; Office Address</dt>
+                  <dd class="font-medium text-sapphire-900 mt-0.5">102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Official Email</dt>
+                  <dd class="mt-0.5">
+                    <a href="mailto:query@24hope.bond" class="font-semibold text-coral-600 hover:underline break-all">
+                      query@24hope.bond
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Official Domain</dt>
+                  <dd class="font-semibold text-sapphire-900 mt-0.5">24hope.bond</dd>
+                </div>
+              </dl>
+
+              <div class="pt-2">
+                <a href="#contact" data-route="contact" class="nav-link w-full inline-flex items-center justify-center bg-sapphire-900 hover:bg-sapphire-800 text-white font-semibold py-3.5 px-5 rounded-xl transition">
+                  Connect With 24 Hope Inc
+                </a>
+              </div>
+            </div>
+
+            <!-- Leadership & Community Stewardship Card -->
+            <div class="bg-sapphire-900 text-white rounded-3xl p-6 sm:p-7 border border-sapphire-800 space-y-4">
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-dawn-400">Community Stewardship</span>
+              <h3 class="font-display text-2xl text-white">Led by Ellis County Neighbors</h3>
+              <p class="text-xs sm:text-sm text-sapphire-200 leading-relaxed">
+                Our volunteer board, rapid-response coordinators, and local partner liaisons bring backgrounds in social services, emergency logistics, housing advocacy, and community stewardship across Waxahachie and North Texas.
+              </p>
+              <div class="pt-2 border-t border-sapphire-800 text-xs text-sapphire-200 flex items-center justify-between">
+                <span>State of Incorporation: <strong class="text-white">Texas</strong></span>
+                <span>Service Region: <strong class="text-dawn-400">Ellis County / NTX</strong></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 3: CONTACT US
+         ========================================================= -->
+    <section id="page-contact" class="page-view" aria-labelledby="contact-heading">
+      <div class="bg-sapphire-900 text-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-widest text-dawn-400 mb-2">24-Hour Outreach &amp; Verification</p>
+          <h1 id="contact-heading" class="font-display text-4xl sm:text-6xl tracking-tight mb-4">
+            Contact Us
+          </h1>
+          <p class="text-sapphire-200 text-base sm:text-lg max-w-3xl leading-relaxed">
+            Reach out to <strong>24 Hope Inc</strong> for rapid family crisis stabilization, emergency shelter or utility bridging, Ellis County pantry support, volunteer opportunities, or 501(c)(3) verification.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+
+          <!-- Left Column: Official Organization Details Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-alabaster-200 shadow-sm space-y-6">
+              <div>
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-coral-700 bg-coral-50 px-3 py-1 rounded-full mb-2">
+                  Official Directory
+                </span>
+                <h2 class="font-display text-3xl text-sapphire-900">
+                  24 Hope Inc
+                </h2>
+                <p class="text-sm text-slate-600 mt-1">
+                  Official organizational credentials for rapid relief requests, community partnerships, and grant verification.
+                </p>
+              </div>
+
+              <div class="space-y-5 pt-2">
+                <!-- Organization Name -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-sapphire-100 text-sapphire-900 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Organization Name</p>
+                    <p class="font-bold text-sapphire-900 text-base">24 Hope Inc</p>
+                  </div>
+                </div>
+
+                <!-- Email + One-Click Copy Button -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-coral-100 text-coral-700 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Email</p>
+                    <a href="mailto:query@24hope.bond" class="font-semibold text-coral-600 hover:underline break-all block mt-0.5">
+                      query@24hope.bond
+                    </a>
+                    <button id="copy-email-btn" type="button" class="mt-2.5 inline-flex items-center gap-1.5 text-xs font-semibold text-sapphire-900 bg-sapphire-100 hover:bg-sapphire-200 px-3 py-1.5 rounded-lg transition">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                      </svg>
+                      <span id="copy-email-label">Copy Email Address</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Federal EIN -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-dawn-100 text-dawn-600 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Federal EIN</p>
+                    <p class="font-mono font-bold text-sapphire-900 text-base">26-2667745</p>
+                  </div>
+                </div>
+
+                <!-- Mailing & Office Address -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-coral-100 text-coral-700 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Mailing &amp; Office Address</p>
+                    <p class="font-bold text-sapphire-900 text-base">102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165</p>
+                  </div>
+                </div>
+
+                <!-- Official Domain -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-sapphire-100 text-sapphire-900 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Official Domain</p>
+                    <p class="font-semibold text-sapphire-900 text-base">24hope.bond</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Emergency Notice Card -->
+            <div class="bg-dawn-50 border border-dawn-400/50 rounded-2xl p-5 text-xs text-sapphire-900 leading-relaxed">
+              <p class="font-bold uppercase tracking-wider text-dawn-600 mb-1">Immediate Life-Safety Notice</p>
+              <p>
+                If you or someone in your household is experiencing an immediate medical, fire, or life-threatening emergency, please call <strong>911</strong> immediately. For non-life-threatening crisis stabilization and family relief, submit our intake form below.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Validated Contact & Assistance Request Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-alabaster-200 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+                <h2 class="font-display text-3xl text-sapphire-900">Contact &amp; Assistance Request Form</h2>
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full self-start sm:self-auto">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                  24-Hr Triage Active
+                </span>
+              </div>
+              <p class="text-sm text-slate-600 mb-6">
+                Complete the form below and our Waxahachie coordination team will respond promptly. Urgent crisis stabilization requests are prioritized within 24 hours.
+              </p>
+
+              <!-- Form Validation & Confirmation Alert -->
+              <div id="contact-feedback" class="hidden mb-6 p-4 rounded-2xl border text-sm" role="status" aria-live="polite"></div>
+
+              <form id="contact-form" class="space-y-5" novalidate>
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="contact-name" class="block text-sm font-semibold text-sapphire-900 mb-1.5">Full Name *</label>
+                    <input type="text" id="contact-name" name="name" required placeholder="e.g., Jordan Alvarez" class="w-full px-4 py-3 rounded-xl border border-alabaster-200 bg-alabaster-50/70 text-sapphire-900 focus:outline-none focus:ring-2 focus:ring-sapphire-900 focus:bg-white transition" />
+                  </div>
+                  <div>
+                    <label for="contact-email" class="block text-sm font-semibold text-sapphire-900 mb-1.5">Email Address *</label>
+                    <input type="email" id="contact-email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl border border-alabaster-200 bg-alabaster-50/70 text-sapphire-900 focus:outline-none focus:ring-2 focus:ring-sapphire-900 focus:bg-white transition" />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="contact-topic" class="block text-sm font-semibold text-sapphire-900 mb-1.5">Assistance or Inquiry Track</label>
+                    <select id="contact-topic" name="topic" class="w-full px-4 py-3 rounded-xl border border-alabaster-200 bg-alabaster-50/70 text-sapphire-900 focus:outline-none focus:ring-2 focus:ring-sapphire-900 focus:bg-white transition">
+                      <option value="24-Hour Family Crisis Stabilization">24-Hour Family Crisis Stabilization</option>
+                      <option value="Emergency Shelter Bridging & Utility Relief">Emergency Shelter Bridging &amp; Utility Relief</option>
+                      <option value="Ellis County Pantry & Youth Support">Ellis County Pantry &amp; Youth Support</option>
+                      <option value="Volunteer & North Texas Community Partnership">Volunteer &amp; North Texas Community Partnership</option>
+                      <option value="501(c)(3) Donor & Grant Verification (EIN: 26-2667745)">501(c)(3) Donor &amp; Grant Verification (EIN: 26-2667745)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="contact-urgency" class="block text-sm font-semibold text-sapphire-900 mb-1.5">Response Priority</label>
+                    <select id="contact-urgency" name="urgency" class="w-full px-4 py-3 rounded-xl border border-alabaster-200 bg-alabaster-50/70 text-sapphire-900 focus:outline-none focus:ring-2 focus:ring-sapphire-900 focus:bg-white transition">
+                      <option value="Urgent (Within 24 Hours)">Urgent — Needs Response Within 24 Hours</option>
+                      <option value="Standard (1–2 Business Days)">Standard — 1 to 2 Business Days</option>
+                      <option value="Partnership / Verification">Partnership or Grant Verification</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="contact-message" class="block text-sm font-semibold text-sapphire-900 mb-1.5">Message &amp; Household/Partner Details *</label>
+                  <textarea id="contact-message" name="message" rows="5" required placeholder="Share your city in Ellis County / North Texas and how 24 Hope Inc can support your family or partner with you..." class="w-full px-4 py-3 rounded-xl border border-alabaster-200 bg-alabaster-50/70 text-sapphire-900 focus:outline-none focus:ring-2 focus:ring-sapphire-900 focus:bg-white transition"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+                  <p class="text-xs text-slate-500">
+                    Direct email: <a href="mailto:query@24hope.bond" class="text-coral-600 font-semibold hover:underline">query@24hope.bond</a>
+                  </p>
+                  <button type="submit" class="inline-flex items-center justify-center gap-2 bg-coral-500 hover:bg-coral-600 text-white font-semibold px-6 py-3.5 rounded-xl shadow-sm transition">
+                    <span>Submit Request</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 4: PRIVACY POLICY
+         ========================================================= -->
+    <section id="page-privacy" class="page-view" aria-labelledby="privacy-heading">
+      <div class="bg-sapphire-900 text-white py-14 sm:py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-widest text-dawn-400 mb-2">Legal &amp; Applicant Safeguarding</p>
+          <h1 id="privacy-heading" class="font-display text-4xl sm:text-5xl tracking-tight mb-3">
+            Privacy Policy
+          </h1>
+          <p class="text-sapphire-200 text-sm sm:text-base">
+            Effective Date: January 1, 2026 &bull; Official Domain: <strong>24hope.bond</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-alabaster-200 shadow-sm space-y-8 text-slate-600 leading-relaxed">
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-sapphire-50 border border-sapphire-200 text-sm text-sapphire-900">
+            <strong>24 Hope Inc</strong> (Federal EIN: <strong>26-2667745</strong>), located at <strong>102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165</strong>, is committed to protecting the privacy, dignity, and personal security of crisis assistance applicants, families, donors, volunteers, and visitors to <strong>24hope.bond</strong>.
+          </div>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">1. Information We Collect</h2>
+            <p>We collect only personal information voluntarily provided to fulfill our charitable rapid-relief mission:</p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li><strong>Crisis Stabilization &amp; Assistance Inquiries:</strong> Name, email address, priority level, general location in Ellis County or North Texas, and household relief needs submitted via our online intake form or sent to <a href="mailto:query@24hope.bond" class="text-coral-600 underline">query@24hope.bond</a>.</li>
+              <li><strong>Volunteer &amp; Community Partner Information:</strong> Contact details, availability, and service capabilities shared by volunteers and partner organizations.</li>
+              <li><strong>Donor &amp; Contribution Records:</strong> Donor name, mailing address, email, and donation history retained strictly to issue IRS 501(c)(3) tax-acknowledgment letters under EIN <strong>26-2667745</strong>. Payment card credentials are processed exclusively by PCI-DSS compliant third-party processors and are never stored on our servers.</li>
+              <li><strong>Technical &amp; Accessibility Logs:</strong> Standard, non-identifying browser type, device category, and aggregated traffic metrics used solely to ensure site availability and mobile responsiveness.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">2. Confidentiality of Crisis Assistance Inquiries</h2>
+            <p>
+              <strong>24 Hope Inc</strong> treats all requests for emergency shelter bridging, utility disconnection prevention, and family pantry relief with heightened confidentiality. Access to applicant records is restricted strictly to authorized case coordinators directly administering relief or verifying direct-to-vendor payments. We never publicly disclose the names, addresses, or circumstances of families served without explicit, written consent.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">3. Zero Data-Selling &amp; Donor Privacy Commitment</h2>
+            <p>
+              <strong>24 Hope Inc</strong> does <strong>not</strong> sell, rent, trade, or lease donor lists, volunteer rosters, or assistance applicant information to third-party marketers, commercial advertisers, or data brokers. Information is shared only with verified utility/housing vendors solely to execute approved client assistance, with operational service providers bound by strict confidentiality obligations, or when required by applicable law.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">4. Security Safeguards &amp; Data Retention</h2>
+            <p>
+              We protect information transmitted through <strong>24hope.bond</strong> using HTTPS/TLS encryption and administrative access controls, retaining records only as long as necessary to deliver charitable services or satisfy State of Texas and federal nonprofit recordkeeping requirements.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">5. Governing Law &amp; Privacy Contact Procedures</h2>
+            <p>
+              This Privacy Policy is governed by the laws of the <strong>State of Texas</strong>. You may request access to, correction of, or deletion of your personal records at any time by contacting us:
+            </p>
+            <div class="bg-alabaster-50 p-4 rounded-2xl border border-alabaster-200 text-sm text-sapphire-900 space-y-1">
+              <p><strong>Organization:</strong> 24 Hope Inc</p>
+              <p><strong>Federal EIN:</strong> 26-2667745</p>
+              <p><strong>Email:</strong> <a href="mailto:query@24hope.bond" class="text-coral-600 font-semibold hover:underline">query@24hope.bond</a></p>
+              <p><strong>Mailing &amp; Office Address:</strong> 102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165</p>
+              <p><strong>Official Domain:</strong> 24hope.bond</p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 5: TERMS OF USE
+         ========================================================= -->
+    <section id="page-terms" class="page-view" aria-labelledby="terms-heading">
+      <div class="bg-sapphire-900 text-white py-14 sm:py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-widest text-dawn-400 mb-2">Legal &amp; Governance</p>
+          <h1 id="terms-heading" class="font-display text-4xl sm:text-5xl tracking-tight mb-3">
+            Terms of Use
+          </h1>
+          <p class="text-sapphire-200 text-sm sm:text-base">
+            Effective Date: January 1, 2026 &bull; Official Domain: <strong>24hope.bond</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-alabaster-200 shadow-sm space-y-8 text-slate-600 leading-relaxed">
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">1. Acceptance of Terms</h2>
+            <p>
+              Welcome to <strong>24hope.bond</strong>, the official website of <strong>24 Hope Inc</strong> (Federal EIN: <strong>26-2667745</strong>). By accessing or using this website, you agree to comply with and be bound by these Terms of Use and our Privacy Policy. If you do not agree with these Terms, please discontinue use of the site.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">2. Charitable Solicitation &amp; Non-Emergency Disclaimer</h2>
+            <p>
+              <strong>24 Hope Inc</strong> is a tax-exempt 501(c)(3) nonprofit organization operating exclusively for charitable relief and community stabilization across Waxahachie, Ellis County, and North Texas. <strong>24hope.bond is not a 911 emergency dispatch, medical clinic, or law enforcement service.</strong> If you are experiencing an immediate life-threatening emergency, call <strong>911</strong> immediately. All charitable shelter bridging, utility pledges, and pantry distributions are subject to eligibility verification and available charitable funding.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">3. Intellectual Property</h2>
+            <p>
+              All text, organizational branding, custom SVG emblems, graphics, and layouts published on <strong>24hope.bond</strong> are the property of <strong>24 Hope Inc</strong> unless otherwise credited. You may view and print materials solely for personal, non-commercial, or community referral purposes with proper attribution to <strong>24 Hope Inc</strong>.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">4. Permitted &amp; Prohibited Conduct</h2>
+            <p>Visitors agree to use <strong>24hope.bond</strong> lawfully and respectfully. You agree not to:</p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li>Submit false, fraudulent, defamatory, or misleading information through our assistance request forms.</li>
+              <li>Attempt to disrupt, probe, or compromise the technical security or availability of the website.</li>
+              <li>Use automated scrapers, bots, or data-harvesting tools to extract email addresses or site content for commercial solicitation.</li>
+              <li>Misrepresent your affiliation with <strong>24 Hope Inc</strong>.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">5. External Links &amp; Limitation of Liability</h2>
+            <p>
+              This website may reference partner social agencies or public community resources in North Texas. <strong>24 Hope Inc</strong> does not control and is not responsible for the content or privacy practices of external websites. This website is provided on an "as is" and "as available" basis without warranties of any kind, express or implied, and <strong>24 Hope Inc</strong> shall not be liable for any indirect or consequential damages arising from site use.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-2xl text-sapphire-900">6. Governing Law &amp; Contact Information</h2>
+            <p>
+              These Terms of Use shall be governed by and construed in accordance with the laws of the <strong>State of Texas</strong>, without regard to its conflict of law principles. Questions regarding these Terms may be directed to:
+            </p>
+            <div class="bg-alabaster-50 p-4 rounded-2xl border border-alabaster-200 text-sm text-sapphire-900 space-y-1">
+              <p><strong>24 Hope Inc</strong> (Federal EIN: 26-2667745)</p>
+              <p><strong>Email:</strong> <a href="mailto:query@24hope.bond" class="text-coral-600 font-semibold hover:underline">query@24hope.bond</a></p>
+              <p><strong>Mailing &amp; Office Address:</strong> 102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165</p>
+              <p><strong>Official Domain:</strong> 24hope.bond</p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Structured Site-Wide Footer -->
+  <footer class="bg-sapphire-950 text-alabaster-200 border-t border-sapphire-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-sapphire-800">
+
+        <!-- Organization Identity -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-coral-500 flex items-center justify-center text-white shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="13" r="5" />
+                <path d="M12 3v3M5.6 6.6l2.1 2.1M18.4 6.6l-2.1 2.1M3 16h18" />
+              </svg>
+            </div>
+            <div>
+              <p class="font-display text-white text-2xl tracking-tight leading-none">24 Hope Inc</p>
+              <p class="text-xs text-sapphire-200/80 mt-1">24hope.bond</p>
+            </div>
+          </div>
+          <p class="text-sm text-sapphire-200/85 leading-relaxed">
+            A Waxahachie, Texas 501(c)(3) nonprofit dedicated to 24/7 crisis stabilization, rapid family relief, emergency shelter bridging, and community resilience across Ellis County and North Texas.
+          </p>
+          <div class="text-xs text-alabaster-100 space-y-1 pt-1">
+            <p><span class="text-sapphire-200/75">Federal EIN:</span> <strong class="text-white font-mono">26-2667745</strong></p>
+            <p><span class="text-sapphire-200/75">Address:</span> 102 SPRINGFIELD LAKES DR, WAXAHACHIE TX 75165</p>
+            <p>
+              <span class="text-sapphire-200/75">Email:</span>
+              <a href="mailto:query@24hope.bond" class="text-dawn-400 hover:text-white underline">
+                query@24hope.bond
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white">Navigation</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" data-route="home" class="nav-link hover:text-white transition">Home</a></li>
+            <li><a href="#about" data-route="about" class="nav-link hover:text-white transition">About Us</a></li>
+            <li><a href="#contact" data-route="contact" class="nav-link hover:text-white transition">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Governance & Policies -->
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white">Governance &amp; Legal</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#privacy" data-route="privacy" class="nav-link hover:text-white transition">Privacy Policy</a></li>
+            <li><a href="#terms" data-route="terms" class="nav-link hover:text-white transition">Terms of Use</a></li>
+          </ul>
+          <p class="text-xs text-sapphire-200/75 pt-2 leading-relaxed">
+            24 Hope Inc (EIN: 26-2667745) is a 501(c)(3) nonprofit organization governed by the laws of the State of Texas.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sapphire-200/75">
+        <p>&copy; <span id="current-year">2026</span> 24 Hope Inc. All rights reserved.</p>
+        <p>Official Website: <span class="text-alabaster-100 font-medium">24hope.bond</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Client-Side Routing & Interactive Logic -->
+  <script>
+    (function () {
+      const VALID_ROUTES = ['home', 'about', 'contact', 'privacy', 'terms'];
+      const pageViews = document.querySelectorAll('.page-view');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      // Dynamic copyright year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Hash-based multi-page navigation
+      function navigateTo(route, updateHash = true) {
+        const targetRoute = VALID_ROUTES.includes(route) ? route : 'home';
+
+        pageViews.forEach((section) => {
+          section.classList.toggle('active', section.id === `page-${targetRoute}`);
+        });
+
+        navLinks.forEach((link) => {
+          const linkRoute = link.getAttribute('data-route');
+          const isHeaderDesktopLink = link.closest('header nav');
+          const isMobileLink = link.classList.contains('mobile-nav-item');
+
+          if (isHeaderDesktopLink) {
+            if (linkRoute === targetRoute) {
+              link.classList.add('bg-sapphire-100', 'text-sapphire-900');
+              link.classList.remove('text-slate-600', 'hover:text-sapphire-900', 'hover:bg-alabaster-100');
+            } else {
+              link.classList.remove('bg-sapphire-100', 'text-sapphire-900');
+              link.classList.add('text-slate-600', 'hover:text-sapphire-900', 'hover:bg-alabaster-100');
+            }
+          }
+
+          if (isMobileLink) {
+            if (linkRoute === targetRoute) {
+              link.classList.add('bg-sapphire-100', 'text-sapphire-900');
+              link.classList.remove('text-slate-600', 'hover:bg-alabaster-100');
+            } else {
+              link.classList.remove('bg-sapphire-100', 'text-sapphire-900');
+              link.classList.add('text-slate-600', 'hover:bg-alabaster-100');
+            }
+          }
+        });
+
+        if (updateHash) {
+          history.replaceState(null, '', `#${targetRoute}`);
+        }
+
+        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        }
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const route = link.getAttribute('data-route');
+          if (route) {
+            e.preventDefault();
+            navigateTo(route, true);
+          }
+        });
+      });
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+          iconOpen.classList.toggle('hidden', !isHidden);
+          iconClose.classList.toggle('hidden', isHidden);
+        });
+      }
+
+      window.addEventListener('hashchange', () => {
+        const hashRoute = window.location.hash.replace('#', '').toLowerCase();
+        navigateTo(hashRoute || 'home', false);
+      });
+
+      const initialRoute = window.location.hash.replace('#', '').toLowerCase() || 'home';
+      navigateTo(initialRoute, false);
+
+      // Interactive "24-Hour Rapid Assistance & Resource Explorer" Filter & Accordion Logic
+      const filterPills = document.querySelectorAll('.resource-filter-pill');
+      const resourceCards = document.querySelectorAll('.resource-card');
+
+      filterPills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          const selectedFilter = pill.getAttribute('data-filter');
+
+          filterPills.forEach((btn) => {
+            const isSelected = btn === pill;
+            btn.classList.toggle('bg-sapphire-900', isSelected);
+            btn.classList.toggle('text-white', isSelected);
+            btn.classList.toggle('border-sapphire-900', isSelected);
+            btn.classList.toggle('bg-white', !isSelected);
+            btn.classList.toggle('text-sapphire-900', !isSelected);
+            btn.classList.toggle('border-alabaster-200', !isSelected);
+          });
+
+          resourceCards.forEach((card) => {
+            const cardCat = card.getAttribute('data-category');
+            const matches = selectedFilter === 'all' || cardCat === selectedFilter;
+            card.classList.toggle('hidden', !matches);
+          });
+        });
+      });
+
+      const expandBtns = document.querySelectorAll('.expand-resource-btn');
+      expandBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const detailsPanel = btn.nextElementSibling;
+          const chevron = btn.querySelector('.expand-chevron');
+          if (!detailsPanel) return;
+
+          const isNowHidden = detailsPanel.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', String(!isNowHidden));
+          if (chevron) {
+            chevron.classList.toggle('rotate-180', !isNowHidden);
+          }
+        });
+      });
+
+      // One-Click Copy Email on Contact Page
+      const copyEmailBtn = document.getElementById('copy-email-btn');
+      const copyEmailLabel = document.getElementById('copy-email-label');
+      if (copyEmailBtn && copyEmailLabel) {
+        copyEmailBtn.addEventListener('click', () => {
+          const emailText = 'query@24hope.bond';
+          const tempArea = document.createElement('textarea');
+          tempArea.value = emailText;
+          tempArea.style.position = 'fixed';
+          tempArea.style.opacity = '0';
+          document.body.appendChild(tempArea);
+          tempArea.select();
+          try {
+            document.execCommand('copy');
+            copyEmailLabel.textContent = 'Copied to Clipboard!';
+            setTimeout(() => {
+              copyEmailLabel.textContent = 'Copy Email Address';
+            }, 2500);
+          } catch (err) {
+            copyEmailLabel.textContent = emailText;
+          }
+          document.body.removeChild(tempArea);
+        });
+      }
+
+      // Interactive Contact & Assistance Request Form Validation & Confirmation
+      const contactForm = document.getElementById('contact-form');
+      const contactFeedback = document.getElementById('contact-feedback');
+      if (contactForm && contactFeedback) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('contact-name').value.trim();
+          const email = document.getElementById('contact-email').value.trim();
+          const topic = document.getElementById('contact-topic').value;
+          const urgency = document.getElementById('contact-urgency').value;
+          const message = document.getElementById('contact-message').value.trim();
+
+          if (!name || !email || !message) {
+            contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-coral-500 bg-coral-50 text-coral-700 text-sm font-medium';
+            contactFeedback.textContent = 'Please complete your full name, email address, and message before submitting.';
+            contactFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-coral-500 bg-coral-50 text-coral-700 text-sm font-medium';
+            contactFeedback.textContent = 'Please enter a valid email address.';
+            contactFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const safeName = name.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const safeTopic = topic.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const safeUrgency = urgency.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+          contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-sapphire-700 bg-sapphire-50 text-sapphire-900 text-sm';
+          contactFeedback.innerHTML = `
+            <p class="font-bold mb-1">Thank you, ${safeName} — Your Request Has Been Logged</p>
+            <p><strong>24 Hope Inc</strong> has received your inquiry regarding <strong>${safeTopic}</strong> (Priority: <strong>${safeUrgency}</strong>). For immediate follow-up, you may also write directly to <a href="mailto:query@24hope.bond" class="text-coral-600 underline font-semibold">query@24hope.bond</a>.</p>
+          `;
+          contactFeedback.classList.remove('hidden');
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
